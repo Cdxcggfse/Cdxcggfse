@@ -50,26 +50,6 @@ feedback              ->  better software
 
 > Replace this section with the exact technologies you use most often. Keeping it honest makes the profile more credible.
 
-## Featured projects
-
-These are the projects I want visitors to understand first. Replace the placeholders with your strongest public repositories.
-
-| Project | Description | Status |
-| --- | --- | --- |
-| [Project One](https://github.com/Cdxgcgfse/REPOSITORY-ONE) | A focused open-source project that solves one clear problem well | Active |
-| [Project Two](https://github.com/Cdxgcgfse/REPOSITORY-TWO) | A practical web tool with a simple setup and useful documentation | Active |
-| [Project Three](https://github.com/Cdxgcgfse/REPOSITORY-THREE) | An experiment, library, or starter project that others can learn from | Exploring |
-
-### How I present each project
-
-Every featured repository should answer these questions quickly.
-
-1. What problem does it solve?
-2. Who is it for?
-3. How can someone try it in under five minutes?
-4. What makes it different or useful?
-5. How can another developer contribute?
-
 ## Open-source workflow
 
 ```mermaid
@@ -126,9 +106,6 @@ flowchart LR
 ## Connect with me
 
 - GitHub  [@Cdxgcgfse](https://github.com/Cdxgcgfse)
-- LinkedIn  [Add your LinkedIn profile](https://www.linkedin.com/)
-- Website  [Add your personal website](https://example.com/)
-- Email  Add a public contact address if you want collaboration requests
 
 ## A note to contributors
 
@@ -139,3 +116,4 @@ Thank you for taking the time to read, test, report, improve, or share my work. 
 ---
 
 <sub>Built in public by Abdelrahman Ahmed. Updated as the work evolves.</sub>
+
